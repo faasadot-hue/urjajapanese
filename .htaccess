@@ -1,0 +1,12 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Force HTTPS (supports direct SSL and reverse proxies)
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !^https$ [NC]
+  RewriteRule ^(.*)$ https://urjalearning.com/$1 [L,R=301]
+
+  # Redirect www to non-www canonical domain
+  RewriteCond %{HTTP_HOST} ^www\.urjalearning\.com$ [NC]
+  RewriteRule ^(.*)$ https://urjalearning.com/$1 [L,R=301]
+</IfModule>
