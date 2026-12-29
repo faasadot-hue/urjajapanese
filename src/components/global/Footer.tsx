@@ -22,7 +22,7 @@ export default function Footer() {
             <div className="space-y-3 text-muted/80 text-sm">
               <p>URJA Japanese Learning & Consulting</p>
               <p>Contact no. : +91 7208090120</p>
-              <p>Email : <a href="https://mail.google.com/mail/?view=cm&fs=1&to=connect@urjalearning.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">connect@urjalearning.com</a></p>
+              <p>Email : <a href="https://mail.google.com/mail/?view=cm&fs=1&to=connect@urjaenexus.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">connect@urjaenexus.com</a></p>
               <p>Address : Pune, Maharashtra</p>
             </div>
           </div>
@@ -103,7 +103,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between text-sm text-muted/60">
-          <p>© 2026 URJA Japanese Learning & Consulting. All rights reserved.</p>
+          <p>© 2026 URJA Enexus Private Limited. All rights reserved.</p>
         </div>
       </div>
     </footer>

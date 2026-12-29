@@ -21,7 +21,7 @@ export default function ContactPage() {
   const quickCards = [
     { title: "WhatsApp", desc: "Fastest response", action: "Open WhatsApp", link: siteConfig.whatsappUrl, icon: MessageCircle },
     { title: "Call", desc: "Speak to our team", action: "+91 7208090120", link: "tel: +91 7208090120", icon: Phone },
-    { title: "Email", desc: "For documents or details", action: "connect@urjalearning.com", link: "https://mail.google.com/mail/?view=cm&fs=1&to=connect@urjalearning.com", icon: Mail },
+    { title: "Email", desc: "For documents or details", action: "connect@urjaenexus.com", link: "https://mail.google.com/mail/?view=cm&fs=1&to=connect@urjaenexus.com", icon: Mail },
   ];
 
   return (

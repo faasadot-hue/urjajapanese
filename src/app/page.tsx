@@ -23,7 +23,7 @@ const homeSchema = {
   "name": "URJA Enexus Private Limited",
   "url": "https://urjalearning.com",
   "telephone": "+91 7208090120",
-  "email": "connect@urjalearning.com",
+  "email": "connect@urjaenexus.com",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "[Full address]",
